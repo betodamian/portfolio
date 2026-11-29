@@ -1,6 +1,7 @@
 {
   "rewrites": [
     { "source": "/chordus", "destination": "https://chordus-zeta.vercel.app/" },
-    { "source": "/chordus/:path*", "destination": "https://chordus-zeta.vercel.app/:path*" }
+    { "source": "/chordus/", "destination": "https://chordus-zeta.vercel.app/" },
+    { "source": "/chordus/:path+", "destination": "https://chordus-zeta.vercel.app/:path+" }
   ]
 }
